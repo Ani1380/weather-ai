@@ -1,0 +1,22 @@
+{
+  "model_type": "LinearRegression",
+  "target": "temperature_celsius",
+  "features": [
+    "humidity",
+    "pressure_mb",
+    "wind_kph",
+    "cloud",
+    "visibility_km",
+    "uv_index",
+    "hour",
+    "month"
+  ],
+  "rows": 24070,
+  "train_rows": 19256,
+  "test_rows": 4814,
+  "metrics": {
+    "mae_celsius": 2.5662,
+    "rmse_celsius": 3.3561,
+    "r2": 0.2449
+  }
+}
